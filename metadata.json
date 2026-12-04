@@ -1,0 +1,6 @@
+{
+  "name": "Dorama Bloom",
+  "description": "A personalized Asian drama discovery and tracking platform to explore K-dramas, C-dramas, J-dramas, and more, curate watchlists, discover by mood, and celebrate your drama journey.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

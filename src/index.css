@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --color-cream: #FFF9F6;
+  --color-blush: #E8A6BF;
+  --color-blush-soft: #F7E1EA;
+  --color-lavender: #E9E1F5;
+  --color-lavender-deep: #6B578C;
+  --color-rose: #C66F95;
+  --color-rose-deep: #9E486E;
+  --color-ink: #493C43;
+  --color-ink-muted: #76656E;
+  --color-surface: #FFFFFF;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  button, a, input, select, textarea {
+    outline-color: var(--color-rose-deep);
+  }
+}
+
+.bloom-shadow {
+  box-shadow: 0 8px 28px -10px rgba(73, 60, 67, 0.08), 0 2px 8px -2px rgba(198, 111, 149, 0.07);
+}
+
+.bloom-shadow-hover {
+  box-shadow: 0 16px 36px -12px rgba(73, 60, 67, 0.13), 0 4px 12px -4px rgba(198, 111, 149, 0.14);
+}
+
+/* Custom subtle scrollbar for horizontal rails */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
